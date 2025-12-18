@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Flip Cards</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="wrap">
+    <h2 class="title">Flip the cards</h2>
+
+    <section class="grid" aria-label="Flip cards">
+      <!-- Copy/paste this card block up to 10 times -->
+      <button class="card" type="button" aria-pressed="false">
+        <span class="card__inner">
+          <span class="face front">Card 1</span>
+          <span class="face back">Back of card 1</span>
+        </span>
+      </button>
+
+      <button class="card" type="button" aria-pressed="false">
+        <span class="card__inner">
+          <span class="face front">Card 2</span>
+          <span class="face back">Back of card 2</span>
+        </span>
+      </button>
+
+      <!-- …add cards 3–10… -->
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
